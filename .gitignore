@@ -1,0 +1,21 @@
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+*.pkl
+historico_atividades.txt
+comodos_dispositivos.json
