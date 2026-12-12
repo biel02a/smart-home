@@ -2,6 +2,12 @@
 
 Simulador de automação residencial com gerenciamento de dispositivos e interface gráfica.
 
+## Demonstração
+
+![Demonstração do núcleo Python: cadastro, mudança de estado e reabertura.](docs/demo.gif)
+
+O GIF mostra operações executadas no simulador com uma lâmpada fictícia, sem interface gráfica ou microfone.
+
 ## Tecnologias / conceitos
 
 Python, CustomTkinter, SpeechRecognition, Pickle.
@@ -54,3 +60,4 @@ Capturas de tela e validação da interface e microfone no Windows.
 ## Validação
 
 Dois testes do núcleo passaram em Linux: persistência/remoção e rejeição de ID inválido. Interface e voz no Windows não foram testadas nesta revisão.
+

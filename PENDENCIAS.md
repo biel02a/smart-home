@@ -1,6 +1,5 @@
-# Pendências — Casa Inteligente
+# Próximos passos
 
-- [ ] Capturas de tela e validação da interface e microfone no Windows.
-- [ ] Confirmar autoria e autorização para publicar.
-- [ ] Revisar dados, credenciais e licença.
-- [ ] Validar execução e exemplos antes de declarar o projeto concluído.
+O cadastro, o acionamento e a recuperação do estado foram verificados com um dispositivo fictício. A demonstração no README usa o núcleo Python.
+
+Falta validar a interface gráfica e o microfone no Windows. Não há teste com dispositivos físicos.
