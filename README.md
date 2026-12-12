@@ -2,12 +2,6 @@
 
 Simulador de automação residencial com gerenciamento de dispositivos e interface gráfica.
 
-> **Status:** Código recuperado; testes parciais.
-
-## Objetivo
-
-Simulador de automação residencial com gerenciamento de dispositivos e interface gráfica.
-
 ## Tecnologias / conceitos
 
 Python, CustomTkinter, SpeechRecognition, Pickle.
@@ -15,10 +9,9 @@ Python, CustomTkinter, SpeechRecognition, Pickle.
 ## Escopo registrado
 
 - Cadastro e remoção de dispositivos.
-- lâmpadas e ar-condicionado.
-- sensores.
-- estados e persistência local.
-- interface com temas e comandos de voz.
+- Simulação de lâmpadas, aparelhos de ar-condicionado e sensores.
+- Controle de estados e persistência local.
+- Interface com temas e comandos de voz.
 
 ## Estrutura
 
@@ -58,6 +51,6 @@ O Wi-Fi e os dispositivos são simulados, não há integração real comprovada 
 
 Capturas de tela e validação da interface e microfone no Windows.
 
-## Créditos e publicação
+## Validação
 
-Projeto de estudo ou portfólio. Confirmar autoria, contribuições de colegas, permissões de dados e licença antes de publicação pública.
+Dois testes do núcleo passaram em Linux: persistência/remoção e rejeição de ID inválido. Interface e voz no Windows não foram testadas nesta revisão.
