@@ -1,34 +1,26 @@
 # Casa Inteligente
 
-Simulador de automação residencial com gerenciamento de dispositivos e interface gráfica.
+Simulador de automação residencial em Python. Você cadastra lâmpadas, ar-condicionado, sensores e um assistente virtual e controla tudo pela interface gráfica. Também há um menu de terminal, com as funções básicas.
 
-## Demonstração
+![Painel da Casa Inteligente com seis dispositivos fictícios](docs/interface-inicio.png)
 
-![Demonstração do núcleo Python: cadastro, mudança de estado e reabertura.](docs/demo.gif)
+![Página de climatização, com temperatura e temporizador do ar-condicionado](docs/interface-climatizacao.png)
 
-O GIF mostra operações executadas no simulador com uma lâmpada fictícia, sem interface gráfica ou microfone.
+As telas são do próprio programa, com dispositivos fictícios.
 
-## Tecnologias / conceitos
+## O que a interface faz
 
-Python, CustomTkinter, SpeechRecognition, Pickle.
+- Cadastra, organiza por cômodo e remove dispositivos.
+- Liga, desliga e muda o estado de cada um: cor da lâmpada, temperatura e temporizador do ar-condicionado, presença e temperatura dos sensores.
+- Aceita comandos por texto ou voz, como "Alexa, ligar Lâmpada da Sala".
+- Guarda os dispositivos, os cômodos e o histórico de atividades no computador.
+- Tem tema claro e escuro.
 
-## Escopo registrado
-
-- Cadastro e remoção de dispositivos.
-- Simulação de lâmpadas, aparelhos de ar-condicionado e sensores.
-- Controle de estados e persistência local.
-- Interface com temas e comandos de voz.
-
-## Estrutura
-
-- `CasaInteligente.py`: classes, dispositivos e persistência.
-- `main.py`: menu em terminal.
-- `interface.py`: aplicação gráfica CustomTkinter.
-- `tests/test_smoke.py`: testes básicos adicionados nesta preparação.
+Os dispositivos e o Wi-Fi são simulados. O programa não controla aparelhos de verdade nem se conecta à Alexa.
 
 ## Como executar
 
-No Windows, usando PowerShell no diretório do projeto:
+Requer Python 3.10 ou superior. No Windows, pelo PowerShell, na pasta do projeto:
 
 ```powershell
 python -m venv .venv
@@ -37,27 +29,44 @@ python -m pip install -r requirements.txt
 python interface.py
 ```
 
-Para executar o menu sem interface gráfica:
+O menu de terminal cadastra, lista, liga, desliga e ajusta dispositivos. Ele não precisa de biblioteca extra:
 
 ```bash
 python main.py
 ```
 
-Para testes do núcleo:
+Para rodar os testes:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
+## Demonstração do núcleo
+
+![Cadastro, mudança de estado e reabertura de uma lâmpada fictícia pelo código Python](docs/demo.gif)
+
+O estado de uma lâmpada continua salvo depois de fechar e abrir o programa.
+
+## Estrutura
+
+- `CasaInteligente.py`: classes, dispositivos e persistência.
+- `interface.py`: interface gráfica em CustomTkinter.
+- `main.py`: menu de terminal.
+- `tests/test_smoke.py`: testes do núcleo.
+- `docs/`: imagens deste README.
+
+O projeto pratica orientação a objetos: classes abstratas, herança múltipla, encapsulamento e polimorfismo.
+
 ## Limitações
 
-O Wi-Fi e os dispositivos são simulados, não há integração real comprovada com equipamentos ou Alexa. O reconhecimento de voz pode depender de microfone, serviço externo e internet. O áudio foi configurado para Windows; outros sistemas precisam de validação. A persistência usa Pickle: não abra arquivos `.pkl` de origem desconhecida. As senhas padrão são valores de demonstração, não credenciais de produção.
-
-## Próximos passos
-
-Capturas de tela e validação da interface e microfone no Windows.
+- O comando de voz usa o reconhecimento do Google. Ele precisa de microfone e internet, e o áudio é enviado a esse serviço.
+- Os dados são salvos com Pickle. Não abra arquivos `.pkl` de origem desconhecida.
+- As senhas de Wi-Fi que já vêm preenchidas são apenas de demonstração.
 
 ## Validação
 
-Dois testes do núcleo passaram em Linux: persistência/remoção e rejeição de ID inválido. Interface e voz no Windows não foram testadas nesta revisão.
+Os dois testes do núcleo passaram em Linux. A interface também foi aberta em Linux, com os comandos por texto. O microfone e o Windows ainda não foram testados. Veja os [detalhes](VALIDACAO.md) e os [próximos passos](PENDENCIAS.md).
 
+## Origem
+
+O projeto nasceu como trabalho em grupo da disciplina de Programação Orientada a Objetos. O histórico e as contribuições de cada pessoa estão no [repositório original](https://github.com/itsmelfreitas/Smart-Home).
