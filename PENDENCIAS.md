@@ -1,5 +1,6 @@
 # Próximos passos
 
-O cadastro, o acionamento e a recuperação do estado foram verificados com um dispositivo fictício. A demonstração no README usa o núcleo Python.
+- Validar a interface gráfica e o microfone no Windows.
+- Corrigir o assistente do menu de terminal: ele entende "desligar" como "ligar". Na interface gráfica, o comando funciona.
 
-Falta validar a interface gráfica e o microfone no Windows. Não há teste com dispositivos físicos.
+Não há teste com dispositivos físicos.

@@ -14,4 +14,6 @@ Ran 2 tests in 0.002s
 OK
 ```
 
-Interface gráfica, dependências externas e microfone não foram executados.
+Interface gráfica: aberta em Linux, em tela virtual, com Python 3.12.3 e CustomTkinter 6.0.0. Foram verificados o painel, as páginas de iluminação, climatização e assistente, a troca de tema e os comandos por texto para ligar e desligar uma lâmpada.
+
+O microfone e a execução no Windows não foram testados.
